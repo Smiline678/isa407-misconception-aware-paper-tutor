@@ -1,0 +1,102 @@
+[
+  {
+    "paper_id": "paper_01",
+    "file": "pdf/setr.pdf",
+    "title": "Shifting from Ranking to Set Selection for Retrieval Augmented Generation",
+    "authors": [
+      "Dahyun Lee",
+      "Yongrae Jo",
+      "Haeju Park",
+      "Moontae Lee"
+    ],
+    "year": 2025,
+    "venue": "ACL 2025",
+    "arxiv_id": "2507.06838",
+    "source_url": "https://arxiv.org/abs/2507.06838",
+    "pdf_url": "https://arxiv.org/pdf/2507.06838",
+    "pages": 14,
+    "topic": "set-wise passage selection for RAG",
+    "selection_reason": "Recent ACL paper with a clear retrieval method, experimental setup, results and limitations."
+  },
+  {
+    "paper_id": "paper_02",
+    "file": "pdf/fair_rag.pdf",
+    "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+    "authors": [
+      "Mohammad Aghajani Asl",
+      "Majid Asgari-Bidhendi",
+      "Behrooz Minaei-Bidgoli"
+    ],
+    "year": 2025,
+    "venue": "arXiv preprint",
+    "arxiv_id": "2510.22344",
+    "source_url": "https://arxiv.org/abs/2510.22344",
+    "pdf_url": "https://arxiv.org/pdf/2510.22344",
+    "pages": 30,
+    "topic": "evidence-gap analysis and iterative RAG",
+    "selection_reason": "Directly relevant to evidence sufficiency, refinement and faithful generation."
+  },
+  {
+    "paper_id": "paper_03",
+    "file": "pdf/kg2rag.pdf",
+    "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+    "authors": [
+      "Xiangrong Zhu",
+      "Yuexiang Xie",
+      "Yi Liu",
+      "Yaliang Li",
+      "Wei Hu"
+    ],
+    "year": 2025,
+    "venue": "NAACL 2025",
+    "arxiv_id": "2502.06864",
+    "source_url": "https://arxiv.org/abs/2502.06864",
+    "pdf_url": "https://arxiv.org/pdf/2502.06864",
+    "pages": 13,
+    "topic": "knowledge-graph-guided RAG",
+    "selection_reason": "Recent NAACL paper with a distinct structured-retrieval method and empirical evaluation."
+  },
+  {
+    "paper_id": "paper_04",
+    "file": "pdf/gfm_rag.pdf",
+    "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+    "authors": [
+      "Linhao Luo",
+      "Zicheng Zhao",
+      "Gholamreza Haffari",
+      "Chen Gong",
+      "Dinh Phung",
+      "Shirui Pan"
+    ],
+    "year": 2025,
+    "venue": "NeurIPS 2025",
+    "arxiv_id": "2502.01113",
+    "source_url": "https://arxiv.org/abs/2502.01113",
+    "pdf_url": "https://arxiv.org/pdf/2502.01113",
+    "pages": 35,
+    "topic": "graph foundation model for RAG",
+    "selection_reason": "Recent NeurIPS paper with a novel graph-retrieval model, multiple datasets and a substantive limitations section."
+  },
+  {
+    "paper_id": "paper_05",
+    "file": "pdf/quranic_rag.pdf",
+    "title": "Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models",
+    "authors": [
+      "Zahra Khalila",
+      "Arbi Haza Nasution",
+      "Winda Monika",
+      "Aytug Onan",
+      "Yohei Murakami",
+      "Yasir Bin Ismail Radi",
+      "Noor Mohammad Osmani"
+    ],
+    "year": 2025,
+    "venue": "International Journal of Advanced Computer Science and Applications",
+    "arxiv_id": "2503.16581",
+    "source_url": "https://arxiv.org/abs/2503.16581",
+    "pdf_url": "https://arxiv.org/pdf/2503.16581",
+    "pages": 11,
+    "topic": "domain-specific RAG evaluation",
+    "selection_reason": "Shorter application-oriented study with model comparisons, human-rated metrics and domain-specific limitations."
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "system": "tfidf_standard_rag",
+  "split": "dev",
+  "top_k": 5,
+  "questions": 10,
+  "evidence_questions": 10,
+  "mean_quote_recall": 0.8,
+  "any_quote_hit_rate": 0.8,
+  "mean_page_recall": 0.8,
+  "any_page_hit_rate": 0.8,
+  "per_item": [
+    {
+      "id": "fact_comprehensive_set",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_initial_retrieval_neutral",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_initial_retrieval_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "fact_fair_rag_sea",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.0,
+      "any_page_hit": false
+    },
+    {
+      "id": "mc_iteration_cost_neutral",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_iteration_cost_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "fact_kg2rag_processes",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "fact_gfm_parameters",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.0,
+      "any_page_hit": false
+    },
+    {
+      "id": "fact_quran_models_metrics",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "insufficient_gpu_cost",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "responses": 30,
+  "success_rate": 0.26666666666666666,
+  "mean_answer_correctness": 0.955,
+  "mean_citation_support": 0.44333333333333336,
+  "unsupported_claim_rate": 0.5666666666666667
+}

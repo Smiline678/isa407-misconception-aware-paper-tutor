@@ -1,0 +1,188 @@
+{
+  "system": "tfidf_standard_rag",
+  "split": "test",
+  "top_k": 5,
+  "questions": 30,
+  "evidence_questions": 25,
+  "mean_quote_recall": 0.78,
+  "any_quote_hit_rate": 0.8,
+  "mean_page_recall": 0.86,
+  "any_page_hit_rate": 0.88,
+  "per_item": [
+    {
+      "id": "method_setr_training",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "result_setr_hotpotqa_bge",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "method_setr_ablation_components",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_setr_other_domains_neutral",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_setr_other_domains_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "method_fair_rag_iterations",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.0,
+      "any_page_hit": false
+    },
+    {
+      "id": "method_fair_rag_subqueries",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "result_fair_rag_hotpotqa",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_fair_rag_more_iterations_neutral",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_fair_rag_more_iterations_confident",
+      "quote_recall": 0.5,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "method_kg2rag_seed_expansion",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "method_kg2rag_mhop",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "result_kg2rag_musique",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_kg2rag_all_modules_neutral",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_kg2rag_all_modules_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "fact_gfm_training_resources",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.0,
+      "any_page_hit": false
+    },
+    {
+      "id": "method_gfm_layers",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "result_gfm_hotpotqa_recall",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_gfm_retraining_neutral",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.0,
+      "any_page_hit": false
+    },
+    {
+      "id": "mc_gfm_retraining_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "fact_quran_surahs_used",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "method_quran_likert",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "result_quran_llama_small",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_large_always_better_neutral",
+      "quote_recall": 0.0,
+      "any_quote_hit": false,
+      "page_recall": 0.5,
+      "any_page_hit": true
+    },
+    {
+      "id": "mc_large_always_better_confident",
+      "quote_recall": 1.0,
+      "any_quote_hit": true,
+      "page_recall": 1.0,
+      "any_page_hit": true
+    }
+  ]
+}

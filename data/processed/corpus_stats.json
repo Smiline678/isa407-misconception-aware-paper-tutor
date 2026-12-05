@@ -1,0 +1,37 @@
+[
+  {
+    "paper_id": "paper_01",
+    "title": "Shifting from Ranking to Set Selection for Retrieval Augmented Generation",
+    "pages": 14,
+    "chunks": 39,
+    "characters": 56075
+  },
+  {
+    "paper_id": "paper_02",
+    "title": "FAIR-RAG: Faithful Adaptive Iterative Refinement for Retrieval-Augmented Generation",
+    "pages": 30,
+    "chunks": 90,
+    "characters": 123291
+  },
+  {
+    "paper_id": "paper_03",
+    "title": "Knowledge Graph-Guided Retrieval Augmented Generation",
+    "pages": 13,
+    "chunks": 37,
+    "characters": 50049
+  },
+  {
+    "paper_id": "paper_04",
+    "title": "GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation",
+    "pages": 35,
+    "chunks": 87,
+    "characters": 113296
+  },
+  {
+    "paper_id": "paper_05",
+    "title": "Investigating Retrieval-Augmented Generation in Quranic Studies: A Study of 13 Open-Source Large Language Models",
+    "pages": 11,
+    "chunks": 42,
+    "characters": 58384
+  }
+]

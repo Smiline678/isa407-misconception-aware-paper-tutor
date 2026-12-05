@@ -1,0 +1,12 @@
+{
+  "locked_on": "2026-12-04",
+  "benchmark_sha256": "3863125550B88CDF8C2C90C198A796133BFA663A183BA7083CDD5657EAA82C36",
+  "systems_py_sha256": "AE5AA2F434D6A135D8FEF5E736A07D0E0066131C1D591DEE88A69EAE4C148EEF",
+  "retrieval_py_sha256": "C165B62FE3743783814088E67C7ACE93FB729E896AEEB3EE82D5D7E192616A80",
+  "generator_model": "deepseek-flash",
+  "reasoning_effort": "low",
+  "retrieval": "TF-IDF word 1-2 grams",
+  "top_k": 5,
+  "development_questions": 10,
+  "locked_test_questions": 30
+}
