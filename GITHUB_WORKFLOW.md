@@ -7,10 +7,11 @@ The project is prepared as a standalone Git repository.
 - local branch: `main`;
 - GitHub repository:
   `https://github.com/Smiline678/isa407-misconception-aware-paper-tutor`;
-- initial uploaded commit: `17db42f` (`Initial ISA407 paper tutor project`);
-- latest workflow-documentation commit before upload finalization: `3326022`;
-- working tree is intended to be clean after the final documentation commit;
-- the `main` branch has been pushed to the public GitHub repository.
+- initial project upload completed;
+- later commits add the evidence-alignment audit, strict RAG ablations, final report
+  and final presentation;
+- the working tree should remain clean after the final submission commit;
+- the `main` branch is the public default branch.
 
 Recommended repository:
 
@@ -31,6 +32,8 @@ Secrets and third-party PDFs are excluded by `.gitignore`.
 - post-fix system outputs and judge outputs;
 - pre-fix archive for transparency;
 - report and presentation outlines;
+- final 11-slide project presentation;
+- ACL-style technical report source and compiled PDF;
 - `prompts.md`;
 - manual-review CSV template.
 

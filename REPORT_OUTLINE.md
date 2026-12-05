@@ -2,6 +2,11 @@
 
 Maximum length: 6 pages excluding references and appendices.
 
+> Historical planning outline. The current report is
+> `report/ISA407_Project_Report.tex` / `report/output/ISA407_Project_Report.pdf`.
+> After evidence alignment, S1 and S2 both score 96.7% and S3 scores 93.3%, so the
+> proposed agent does not outperform standard RAG.
+
 ## 1. Abstract
 
 One paragraph covering:

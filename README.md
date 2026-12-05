@@ -22,8 +22,13 @@ Implemented and run:
   - S1: standard paper RAG;
   - S2: beginner-style paper RAG;
   - S3: claim extraction, evidence verdicts, refinement and evidence-gated answer;
+- strict answer-control ablations for the RAG prompts:
+  - S1-strict;
+  - S2-strict (plain language with a hard evidence-only constraint);
 - evaluation script using a strict rubric judge.
 - DeepSeek-based locked-test experiment with post-fix output verification.
+- an 11-slide group presentation with editable charts and speaker notes;
+- a compiled group technical-report draft based on the locked-test results.
 
 ## Environment
 
@@ -72,6 +77,8 @@ Start with development questions:
 
 ```bash
 python scripts/run_systems.py --split dev --systems s0,s1,s2,s3 --top-k 5
+python scripts/run_systems.py \
+  --split dev --systems s1_strict,s2_strict --top-k 5
 ```
 
 Freeze prompts and inspect development results before running the locked test split:
@@ -88,13 +95,30 @@ is accepted as a compatibility fallback.
 
 | System | Success |
 |---|---:|
-| S0 Direct LLM | 30.0% |
-| S1 Standard RAG | 23.3% |
-| S2 Beginner RAG | 16.7% |
+| S0 Direct LLM | 33.3% |
+| S1 Standard RAG | 96.7% |
+| S2 Beginner RAG | 96.7% |
 | S3 Misconception-Aware Agent | 93.3% |
 
-See `RESULTS.md` for confidence intervals, paired McNemar tests, per-category
-results and limitations.
+The current results use an evidence-aligned judge. S1 and S2 have identical
+pass/fail outcomes and are one question better than S3, so the earlier apparent
+S3 advantage is withdrawn. See `RESULTS.md` for the evidence-alignment fix,
+confidence intervals, paired McNemar tests, per-category results and limitations.
+
+## Project deliverables
+
+- Presentation:
+  `presentation/output/ISA407_Group_Project_Slides_final.pptx`
+- Report source:
+  `report/ISA407_Project_Report.tex`
+- Compiled report:
+  `report/output/ISA407_Project_Report.pdf`
+- Locked-test analysis:
+  `RESULTS.md` and `data/system_runs/test_comparison_evidencefix.json`
+
+The presentation and report state the same primary result and retain the main
+limitations: 30 locked-test questions, a shared model family for generation and
+judging, and incomplete human annotation.
 
 ## Judge generated responses
 
@@ -104,6 +128,14 @@ python scripts/evaluate_runs.py data/system_runs/s1_test_MODEL_top5.jsonl
 
 The judge applies answer correctness, citation support, unsupported claims,
 misconception correction and appropriate abstention.
+
+For retained historical files, write the corrected rejudgment to a new suffix:
+
+```bash
+python scripts/evaluate_runs.py \
+  data/system_runs/s1_test_deepseek-flash_top5.jsonl \
+  --output-suffix _evidencefix
+```
 
 Export a deterministic human-validation sample:
 

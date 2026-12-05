@@ -1,5 +1,10 @@
 # 10-Minute Presentation Outline
 
+> Historical planning outline. The current deliverable is
+> `presentation/output/ISA407_Group_Project_Slides_final.pptx`, which uses the
+> evidence-aligned results in `RESULTS.md`. The old S3 advantage listed below is not
+> the current conclusion.
+
 ## Slide 1: Problem
 
 Paper RAG often answers a student's question even when the question contains a wrong

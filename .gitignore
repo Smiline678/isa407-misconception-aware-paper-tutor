@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded third-party paper PDFs are fetched by script instead of redistributed.
+data/papers/pdf/*.pdf
+
+# Local editor/system files.
+.idea/
+.vscode/
+
+# Local presentation build artifacts.
+presentation/build/node_modules
+presentation/build/debug-*
+presentation/build/*_draft.pptx*
+presentation/build/draft_previews/
+presentation/build/final_previews/
+presentation/archive/
+
+# Temporary chart and finalizer workspaces.
+.chart-data-*/
+.codex-finalizer/
+report/output/previews/
+report/output/*.log
+
+# Local submission archive generated from a tested commit.
+submission/

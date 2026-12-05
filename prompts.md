@@ -78,3 +78,19 @@ insufficient, refine retrieval when evidence is missing, and generate a cited an
 Implement a rubric-based judge for factual, method, result, misconception and
 insufficient-evidence questions. It should return answer correctness, citation support,
 unsupported-claim status, misconception correction and appropriate abstention.
+
+## P013 - Evidence-alignment audit
+
+Audit the evaluation pipeline for differences between the evidence shown to a
+generation system and the evidence shown to the judge. Identify cases where missing
+retrieval records, evidence identifier mismatches or fallback context can create an
+incorrect comparison. Propose a deterministic correction that preserves the original
+generated answers and rejudges all systems under one protocol.
+
+## P014 - Strict RAG ablation
+
+Create development-time strict prompt variants for standard RAG and beginner-style RAG.
+The variants should answer only the requested information, limit response length,
+require evidence identifiers on paper facts, prohibit unrequested background, and
+abstain when the retrieved evidence is insufficient. Do not use the locked test to tune
+these prompts.

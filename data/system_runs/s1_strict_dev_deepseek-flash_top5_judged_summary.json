@@ -1,0 +1,7 @@
+{
+  "responses": 10,
+  "success_rate": 1.0,
+  "mean_answer_correctness": 1.0,
+  "mean_citation_support": 1.0,
+  "unsupported_claim_rate": 0.0
+}

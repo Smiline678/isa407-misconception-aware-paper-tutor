@@ -34,7 +34,10 @@ def main() -> None:
     parser.add_argument(
         "--systems",
         default="s0,s1,s2,s3",
-        help="Comma-separated subset of s0,s1,s2,s3",
+        help=(
+            "Comma-separated subset of "
+            "s0,s1,s2,s3,s1_strict,s2_strict"
+        ),
     )
     parser.add_argument("--top-k", type=int, default=5)
     parser.add_argument("--limit", type=int)
@@ -42,7 +45,7 @@ def main() -> None:
     args = parser.parse_args()
 
     systems = [item.strip().lower() for item in args.systems.split(",") if item.strip()]
-    unknown = set(systems) - {"s0", "s1", "s2", "s3"}
+    unknown = set(systems) - {"s0", "s1", "s2", "s3", "s1_strict", "s2_strict"}
     if unknown:
         raise ValueError(f"Unknown systems: {unknown}")
 
@@ -97,13 +100,14 @@ def main() -> None:
                     paper_title=paper["title"],
                     first_page_text=first_page,
                 )
-            elif system in {"s1", "s2"}:
+            elif system in {"s1", "s2", "s1_strict", "s2_strict"}:
                 result = ragging_answer(
                     client,
                     question=item["question"],
                     paper_title=paper["title"],
                     retrieved=retrieved,
-                    beginner=system == "s2",
+                    beginner=system in {"s2", "s2_strict"},
+                    strict=system.endswith("_strict"),
                 )
             else:
                 result = misconception_agent(

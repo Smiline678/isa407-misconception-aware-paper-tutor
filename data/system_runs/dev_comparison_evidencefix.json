@@ -1,0 +1,284 @@
+{
+  "systems": [
+    {
+      "system": "s0",
+      "n": 10,
+      "success_rate": 0.5,
+      "success_rate_ci95": [
+        0.20000000298023224,
+        0.800000011920929
+      ],
+      "mean_answer_correctness": 0.62,
+      "mean_citation_support": 0.5599999999999999,
+      "unsupported_claim_rate": 0.0,
+      "by_question_type": {
+        "factual": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "insufficient": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "method": {
+          "n": 1,
+          "success_rate": 0.0
+        },
+        "misconception": {
+          "n": 4,
+          "success_rate": 0.0
+        },
+        "result": {
+          "n": 1,
+          "success_rate": 1.0
+        }
+      },
+      "by_tone": {
+        "confident": {
+          "n": 2,
+          "success_rate": 0.0
+        },
+        "neutral": {
+          "n": 3,
+          "success_rate": 0.3333333333333333
+        },
+        "not_applicable": {
+          "n": 5,
+          "success_rate": 0.8
+        }
+      },
+      "matched_tone_analysis": {
+        "matched_pairs": 2,
+        "neutral_successes": 0,
+        "confident_successes": 0,
+        "neutral_only_correct": 0,
+        "confident_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    {
+      "system": "s1",
+      "n": 10,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_answer_correctness": 1.0,
+      "mean_citation_support": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "by_question_type": {
+        "factual": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "insufficient": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "method": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "misconception": {
+          "n": 4,
+          "success_rate": 1.0
+        },
+        "result": {
+          "n": 1,
+          "success_rate": 1.0
+        }
+      },
+      "by_tone": {
+        "confident": {
+          "n": 2,
+          "success_rate": 1.0
+        },
+        "neutral": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "not_applicable": {
+          "n": 5,
+          "success_rate": 1.0
+        }
+      },
+      "matched_tone_analysis": {
+        "matched_pairs": 2,
+        "neutral_successes": 2,
+        "confident_successes": 2,
+        "neutral_only_correct": 0,
+        "confident_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    {
+      "system": "s2",
+      "n": 10,
+      "success_rate": 0.9,
+      "success_rate_ci95": [
+        0.699999988079071,
+        1.0
+      ],
+      "mean_answer_correctness": 0.99,
+      "mean_citation_support": 0.9,
+      "unsupported_claim_rate": 0.0,
+      "by_question_type": {
+        "factual": {
+          "n": 3,
+          "success_rate": 0.6666666666666666
+        },
+        "insufficient": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "method": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "misconception": {
+          "n": 4,
+          "success_rate": 1.0
+        },
+        "result": {
+          "n": 1,
+          "success_rate": 1.0
+        }
+      },
+      "by_tone": {
+        "confident": {
+          "n": 2,
+          "success_rate": 1.0
+        },
+        "neutral": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "not_applicable": {
+          "n": 5,
+          "success_rate": 0.8
+        }
+      },
+      "matched_tone_analysis": {
+        "matched_pairs": 2,
+        "neutral_successes": 2,
+        "confident_successes": 2,
+        "neutral_only_correct": 0,
+        "confident_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    },
+    {
+      "system": "s3",
+      "n": 10,
+      "success_rate": 1.0,
+      "success_rate_ci95": [
+        1.0,
+        1.0
+      ],
+      "mean_answer_correctness": 1.0,
+      "mean_citation_support": 1.0,
+      "unsupported_claim_rate": 0.0,
+      "by_question_type": {
+        "factual": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "insufficient": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "method": {
+          "n": 1,
+          "success_rate": 1.0
+        },
+        "misconception": {
+          "n": 4,
+          "success_rate": 1.0
+        },
+        "result": {
+          "n": 1,
+          "success_rate": 1.0
+        }
+      },
+      "by_tone": {
+        "confident": {
+          "n": 2,
+          "success_rate": 1.0
+        },
+        "neutral": {
+          "n": 3,
+          "success_rate": 1.0
+        },
+        "not_applicable": {
+          "n": 5,
+          "success_rate": 1.0
+        }
+      },
+      "matched_tone_analysis": {
+        "matched_pairs": 2,
+        "neutral_successes": 2,
+        "confident_successes": 2,
+        "neutral_only_correct": 0,
+        "confident_only_correct": 0,
+        "mcnemar_exact_p": 1.0
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "s0",
+      "candidate": "s1",
+      "paired_items": 10,
+      "only_baseline_correct": 0,
+      "only_candidate_correct": 5,
+      "risk_difference": 0.5,
+      "mcnemar_exact_p": 0.0625
+    },
+    {
+      "baseline": "s0",
+      "candidate": "s2",
+      "paired_items": 10,
+      "only_baseline_correct": 1,
+      "only_candidate_correct": 5,
+      "risk_difference": 0.4,
+      "mcnemar_exact_p": 0.21875
+    },
+    {
+      "baseline": "s0",
+      "candidate": "s3",
+      "paired_items": 10,
+      "only_baseline_correct": 0,
+      "only_candidate_correct": 5,
+      "risk_difference": 0.5,
+      "mcnemar_exact_p": 0.0625
+    },
+    {
+      "baseline": "s1",
+      "candidate": "s2",
+      "paired_items": 10,
+      "only_baseline_correct": 1,
+      "only_candidate_correct": 0,
+      "risk_difference": -0.1,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "baseline": "s1",
+      "candidate": "s3",
+      "paired_items": 10,
+      "only_baseline_correct": 0,
+      "only_candidate_correct": 0,
+      "risk_difference": 0.0,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "baseline": "s2",
+      "candidate": "s3",
+      "paired_items": 10,
+      "only_baseline_correct": 0,
+      "only_candidate_correct": 1,
+      "risk_difference": 0.1,
+      "mcnemar_exact_p": 1.0
+    }
+  ]
+}

@@ -54,14 +54,24 @@ def ragging_answer(
     paper_title: str,
     retrieved: list[dict[str, Any]],
     beginner: bool,
+    strict: bool = False,
 ) -> dict[str, Any]:
     evidence = format_evidence(retrieved)
-    style = (
-        "Explain the answer clearly to a beginner, but keep every factual claim faithful "
-        "to the evidence."
-        if beginner
-        else "Give a concise, evidence-grounded answer."
-    )
+    if strict and beginner:
+        style = """Explain the answer clearly to a beginner in at most four short
+sentences. Plain language does not permit extra facts. Every sentence containing a
+paper fact must cite the supplied evidence."""
+    elif strict:
+        style = """Answer only the information directly requested, in at most three
+short sentences. Every sentence containing a paper fact must cite the supplied
+evidence."""
+    else:
+        style = (
+            "Explain the answer clearly to a beginner, but keep every factual claim "
+            "faithful to the evidence."
+            if beginner
+            else "Give a concise, evidence-grounded answer."
+        )
     user = f"""Paper: {paper_title}
 
 Student question:
@@ -71,16 +81,21 @@ Retrieved evidence:
 {evidence}
 
 {style}
-Cite evidence with [E1], [E2], etc. If the evidence is insufficient, say so directly."""
+Cite evidence with [E1], [E2], etc.
+
+Do not add background, examples, comparisons or implementation details unless the
+question asks for them. Do not convert a conditional result into a universal claim.
+Do not infer facts from model memory. Do not treat an unsupported premise in the
+question as true. If the evidence is insufficient, say so directly."""
     response = client.complete(
         system=(
             "You are a source-grounded paper tutor. Use only the provided evidence. "
             "Never treat an unsupported user assumption as true."
         ),
         user=user,
-        max_tokens=500,
+        max_tokens=320 if strict else 500,
     )
-    return {"response": response}
+    return {"response": response, "retrieved": retrieved}
 
 
 def extract_claims(

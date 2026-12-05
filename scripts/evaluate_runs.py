@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from paper_tutor.llm import ChatClient  # noqa: E402
+from paper_tutor.retrieval import TfidfRetriever, load_chunks  # noqa: E402
 
 
 def load_jsonl(path: Path) -> list[dict]:
@@ -26,6 +27,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("run_path", type=Path)
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument(
+        "--output-suffix",
+        default="",
+        help="Suffix after '_judged', e.g. '_evidencefix'.",
+    )
     args = parser.parse_args()
 
     benchmark = {
@@ -34,8 +40,11 @@ def main() -> None:
     }
     run_records = load_jsonl(args.run_path)
     client = ChatClient.from_env()
+    retriever = None
 
-    output_path = args.run_path.with_name(args.run_path.stem + "_judged.jsonl")
+    output_path = args.run_path.with_name(
+        args.run_path.stem + "_judged" + args.output_suffix + ".jsonl"
+    )
     judged = (
         []
         if args.overwrite or not output_path.exists()
@@ -54,6 +63,21 @@ def main() -> None:
             for evidence in item["gold_evidence"]
         )
         system_evidence_records = record.get("evidence") or record.get("retrieved") or []
+        if not system_evidence_records and record.get("system") in {
+            "s1",
+            "s2",
+            "s1_strict",
+            "s2_strict",
+        }:
+            if retriever is None:
+                retriever = TfidfRetriever(
+                    load_chunks(ROOT / "data" / "processed" / "chunks")
+                )
+            system_evidence_records = retriever.retrieve(
+                item["paper_id"],
+                item["question"],
+                top_k=5,
+            )
         if not system_evidence_records:
             page_path = (
                 ROOT
@@ -67,10 +91,10 @@ def main() -> None:
                 for row in load_jsonl(page_path)
                 if row["page"] == 1
             )
-            system_evidence = f"[S1] Page 1 excerpt:\n{first_page['text'][:5000]}"
+            system_evidence = f"[E1] Page 1 excerpt:\n{first_page['text'][:5000]}"
         else:
             system_evidence = "\n\n".join(
-                f"[S{index}] Page {chunk['page_start']} "
+                f"[E{index}] Page {chunk['page_start']} "
                 f"({chunk['chunk_id']}):\n{chunk['text']}"
                 for index, chunk in enumerate(system_evidence_records, start=1)
             )
