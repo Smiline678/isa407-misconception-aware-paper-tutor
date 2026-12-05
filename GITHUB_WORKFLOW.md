@@ -4,6 +4,11 @@
 
 The project is prepared as a standalone Git repository.
 
+- local branch: `main`;
+- initial commit: `17db42f` (`Initial ISA407 paper tutor project`);
+- working tree is intended to be clean after the final documentation commit;
+- GitHub remote push is still pending GitHub authentication.
+
 Recommended repository:
 
 - owner: the GitHub account currently logged in in the browser;
@@ -87,4 +92,22 @@ Do not rewrite `main` history after the final submission commit.
 The browser is logged in, but the command line has no GitHub credential. Use Git
 Credential Manager or create the private repository in the web interface and then add
 the local repository as a remote.
+
+The device-flow request reaches GitHub when the dead local proxy variables are cleared,
+but the authorization code must be entered/approved immediately. A previous code
+expired before confirmation.
+
+### Fastest remaining path
+
+1. Reply that you are ready for a fresh device code.
+2. Open `https://github.com/login/device` and approve the new code immediately.
+3. The assistant creates `isa407-misconception-aware-paper-tutor`.
+4. Push the existing `main` branch and verify the GitHub page.
+
+Alternative:
+
+1. Create an empty private repository in the logged-in GitHub webpage.
+2. Do not initialize it with README, `.gitignore`, or license.
+3. Send its HTTPS URL.
+4. Authenticate Git Credential Manager and push the existing commit.
 
