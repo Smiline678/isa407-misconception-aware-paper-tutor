@@ -1,5 +1,8 @@
 # Misconception-Aware Paper Tutor
 
+Private GitHub repository:
+<https://github.com/Smiline678/isa407-misconception-aware-paper-tutor>
+
 Option X project for ISA407: a citation-grounded paper-reading agent that detects
 student claims, verifies them against paper evidence, corrects misconceptions and
 abstains when the paper does not contain enough information.

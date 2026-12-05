@@ -5,9 +5,12 @@
 The project is prepared as a standalone Git repository.
 
 - local branch: `main`;
-- initial commit: `17db42f` (`Initial ISA407 paper tutor project`);
+- GitHub repository:
+  `https://github.com/Smiline678/isa407-misconception-aware-paper-tutor`;
+- initial uploaded commit: `17db42f` (`Initial ISA407 paper tutor project`);
+- latest workflow-documentation commit before upload finalization: `3326022`;
 - working tree is intended to be clean after the final documentation commit;
-- GitHub remote push is still pending GitHub authentication.
+- the `main` branch has been pushed to the private GitHub repository.
 
 Recommended repository:
 
@@ -87,27 +90,19 @@ For the remaining work:
 
 Do not rewrite `main` history after the final submission commit.
 
-## Current authentication note
+## Authentication completed
 
-The browser is logged in, but the command line has no GitHub credential. Use Git
-Credential Manager or create the private repository in the web interface and then add
-the local repository as a remote.
+Git Credential Manager authentication is now available for the command line.
 
-The device-flow request reaches GitHub when the dead local proxy variables are cleared,
-but the authorization code must be entered/approved immediately. A previous code
-expired before confirmation.
+The repository was created privately under the authenticated account and the existing
+`main` branch was pushed successfully.
 
-### Fastest remaining path
+### Next work on GitHub
 
-1. Reply that you are ready for a fresh device code.
-2. Open `https://github.com/login/device` and approve the new code immediately.
-3. The assistant creates `isa407-misconception-aware-paper-tutor`.
-4. Push the existing `main` branch and verify the GitHub page.
-
-Alternative:
-
-1. Create an empty private repository in the logged-in GitHub webpage.
-2. Do not initialize it with README, `.gitignore`, or license.
-3. Send its HTTPS URL.
-4. Authenticate Git Credential Manager and push the existing commit.
+1. Add the other three group members as collaborators.
+2. Ask each member to clone the private repository.
+3. Complete the two-reviewer annotation independently.
+4. Commit annotation results and agreement output.
+5. Add report and slides branches or folders.
+6. Tag the final tested commit before building `group_name.zip`.
 
